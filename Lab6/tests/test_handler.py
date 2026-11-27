@@ -70,5 +70,4 @@ def test_wrong_method_returns_405():
     status, _ = parse(make_event("GET", "/echo"))
     assert status == 405
 
-def test_intentional_failure():
-    assert 1 == 2, "Intentional failure to verify CI pipeline"
+
